@@ -1,0 +1,15 @@
+/* спрайтовая анимация звезд2 */
+
+@keyframes star-light {
+  0% {
+    background-position-x: 0;
+  }
+
+  100% {
+    background-position-x: 100%;
+  }
+}
+
+.star:hover {
+  animation: star-light 0.1s steps(1) forwards;
+}
