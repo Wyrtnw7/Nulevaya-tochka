@@ -7,11 +7,236 @@
     <link rel="stylesheet" href="stylesheets/style.css" />
   </head>
   <body>
-    <div class="stars">
-      <div class="star"></div>
-      <div class="star"></div>
-      <div class="star"></div>
-      <div class="star"></div>
+    <!-- Первый экран -->
+    <section class="first-screen">
+      <div class="first-screen__stars">
+        <div class="first-star small"></div>
+        <div class="first-star small"></div>
+        <div class="first-star medium"></div>
+        <div class="first-star small"></div>
+        <div class="first-star medium"></div>
+        <div class="first-star small"></div>
+        <div class="first-star big"></div>
+        <div class="first-star small"></div>
+        <div class="first-star medium"></div>
+        <div class="first-star medium"></div>
+        <div class="first-star small"></div>
+        <div class="first-star small"></div>
+        <div class="first-star big"></div>
+        <div class="first-star big"></div>
+        <div class="first-star medium"></div>
+        <div class="first-star medium"></div>
+        <div class="first-star small"></div>
+        <div class="first-star small"></div>
+        <div class="first-star small"></div>
+        <div class="first-star small"></div>
+      </div>
+
+      <!-- Бегущая лента мастей -->
+      <div class="suits-ticker">
+        <div class="suits-ticker__track">
+          <img src="images/masti.png" alt="" />
+          <img src="images/masti.png" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ЭКРАН С ТРЕМЯ АНИМАЦИЯМИ -->
+
+    <div class="animation-row">
+      <!-- ЛЕВАЯ ЧАСТЬ: БИЛЕТ И ЗВЁЗДЫ -->
+
+      <div class="animation-left">
+        <!-- АНИМАЦИЯ ПРЫГАЮЩЕГО БИЛЕТА -->
+        <section class="second-screen">
+          <img src="images/tiket.png" class="ticket-jump" alt="Билет" />
+        </section>
+
+        <!-- АНИМАЦИЯ ЗВЁЗД -->
+        <div class="stars">
+          <div class="star"></div>
+          <div class="star"></div>
+          <div class="star"></div>
+          <div class="star"></div>
+        </div>
+      </div>
+
+      <!-- ПРАВАЯ ЧАСТЬ: ПАДАЮЩИЕ ФИШКИ -->
+
+      <section class="falling-screen">
+        <div class="falling-chips">
+          <img src="images/f1.png" class="falling-chip falling-chip-1" alt="" />
+          <img src="images/f2.png" class="falling-chip falling-chip-2" alt="" />
+          <img src="images/f3.png" class="falling-chip falling-chip-3" alt="" />
+          <img src="images/f4.png" class="falling-chip falling-chip-4" alt="" />
+          <img src="images/f5.png" class="falling-chip falling-chip-5" alt="" />
+          <img src="images/f6.png" class="falling-chip falling-chip-6" alt="" />
+          <img src="images/f7.png" class="falling-chip falling-chip-7" alt="" />
+        </div>
+      </section>
     </div>
+    <!-- Третий экран с типографикой -->
+
+    <section class="letters-screen">
+      <img
+        src="images/slaid31.png"
+        class="letters-image letters-image--1"
+        alt="Первая типографическая композиция"
+      />
+
+      <img
+        src="images/slaid32.png"
+        class="letters-image letters-image--2"
+        alt="Вторая типографическая композиция"
+      />
+
+      <img
+        src="images/slaid33.png"
+        class="letters-image letters-image--3"
+        alt="Третья типографическая композиция"
+      />
+    </section>
+
+    <!-- Четвертый экран — игровой автомат и фишки -->
+
+    <section class="slot-screen">
+      <!-- Игровой автомат -->
+
+      <div class="slot-machine">
+        <img
+          src="images/avtomat3.png"
+          class="slot-body"
+          alt="Игровой автомат"
+        />
+
+        <div class="reel-window reel-window--1">
+          <div class="reel-track">
+            <img src="images/73.png" alt="" />
+            <img src="images/73.png" alt="" />
+            <img src="images/73.png" alt="" />
+            <img src="images/73.png" alt="" />
+          </div>
+        </div>
+
+        <div class="reel-window reel-window--2">
+          <div class="reel-track">
+            <img src="images/73.png" alt="" />
+            <img src="images/73.png" alt="" />
+            <img src="images/73.png" alt="" />
+            <img src="images/73.png" alt="" />
+          </div>
+        </div>
+
+        <div class="reel-window reel-window--3">
+          <div class="reel-track">
+            <img src="images/73.png" alt="" />
+            <img src="images/73.png" alt="" />
+            <img src="images/73.png" alt="" />
+            <img src="images/73.png" alt="" />
+          </div>
+        </div>
+
+        <div class="slot-fireworks">
+          <img src="images/salut1.png" class="firework-frame frame-1" alt="" />
+          <img src="images/salut2.png" class="firework-frame frame-2" alt="" />
+          <img src="images/salut3.png" class="firework-frame frame-3" alt="" />
+          <img src="images/salut4.png" class="firework-frame frame-4" alt="" />
+          <img src="images/salut5.png" class="firework-frame frame-5" alt="" />
+          <img src="images/salut6.png" class="firework-frame frame-6" alt="" />
+          <img src="images/salut7.png" class="firework-frame frame-7" alt="" />
+        </div>
+      </div>
+
+      <!-- Блок с фишками -->
+
+      <div class="chips-grid">
+        <div class="chip">
+          <img src="images/fb1.png" class="chip__normal" alt="" />
+          <img src="images/fb2.png" class="chip__hover" alt="" />
+        </div>
+
+        <div class="chip">
+          <img src="images/fr1.png" class="chip__normal" alt="" />
+          <img src="images/fr2.png" class="chip__hover" alt="" />
+        </div>
+
+        <div class="chip">
+          <img src="images/fr3.png" class="chip__normal" alt="" />
+          <img src="images/fr4.png" class="chip__hover" alt="" />
+        </div>
+
+        <div class="chip">
+          <img src="images/fg1.png" class="chip__normal" alt="" />
+          <img src="images/fg2.png" class="chip__hover" alt="" />
+        </div>
+
+        <div class="chip">
+          <img src="images/fg3.png" class="chip__normal" alt="" />
+          <img src="images/fg4.png" class="chip__hover" alt="" />
+        </div>
+
+        <div class="chip">
+          <img src="images/fb3.png" class="chip__normal" alt="" />
+          <img src="images/fb4.png" class="chip__hover" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Пятый экран — билетный автомат и колесо -->
+    <section class="wheel-ticket-screen">
+      <div class="ticket-screen">
+        <img src="images/fon5.png" class="ticket-background" alt="" />
+
+        <div class="ticket-machine">
+          <div class="ticket-window">
+            <img
+              src="images/bilet1.png"
+              class="machine-ticket ticket-1"
+              alt=""
+            />
+            <img
+              src="images/bilet2.png"
+              class="machine-ticket ticket-2"
+              alt=""
+            />
+            <img
+              src="images/bilet3.png"
+              class="machine-ticket ticket-3"
+              alt=""
+            />
+            <img
+              src="images/bilet4.png"
+              class="machine-ticket ticket-4"
+              alt=""
+            />
+            <img
+              src="images/bilet5.png"
+              class="machine-ticket ticket-5"
+              alt=""
+            />
+            <img
+              src="images/bilet6.png"
+              class="machine-ticket ticket-6"
+              alt=""
+            />
+          </div>
+
+          <img src="images/prorez5.png" class="ticket-slot" alt="" />
+        </div>
+      </div>
+
+      <div class="wheel-screen">
+        <img src="images/fon5.2.png" class="wheel-background" alt="" />
+        <img src="images/koleso5.png" class="wheel-image" alt="" />
+        <img src="images/strela5.png" class="wheel-pointer" alt="" />
+      </div>
+    </section>
+    <section class="crane-screen">
+      <div class="crane"></div>
+
+      <div class="crane-letter-wrap">
+        <img src="images/kyb.png" class="crane-letter" alt="Буква О" />
+      </div>
+    </section>
   </body>
 </html>

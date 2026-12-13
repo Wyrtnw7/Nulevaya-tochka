@@ -1,26 +1,931 @@
-/* блок со звездами2 */
+/* первый экран */
 
-.stars {
+.first-screen {
+  position: relative;
+  width: 100%;
+  max-width: 1920px;
+  aspect-ratio: 16 / 9;
+  background-image: url("../images/fons1.png");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+.first-screen__stars {
+  position: absolute;
+  inset: 0;
+}
+
+/* Общие настройки звёзд */
+
+.first-star {
+  position: absolute;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  opacity: 0.3;
+  animation: star-twinkle 2.5s ease-in-out infinite alternate;
+}
+
+/* Размеры */
+
+.first-star.big {
+  width: 75px;
+  height: 75px;
+  background-image: url("../images/Bigstar.png");
+}
+
+.first-star.medium {
+  width: 48px;
+  height: 48px;
+  background-image: url("../images/Mediumstar.png");
+}
+
+.first-star.small {
+  width: 27px;
+  height: 27px;
+  background-image: url("../images/Smallstar.png");
+}
+
+/* Расположение */
+
+.first-screen__stars {
+  position: absolute;
+  inset: 0;
+}
+
+.first-star {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  aspect-ratio: 1;
+  opacity: 0.3;
+  animation: star-twinkle 1.6s ease-in-out infinite alternate;
+}
+
+.first-star.big {
+  width: 6%;
+  background-image: url("../images/Bigstar.png");
+}
+
+.first-star.medium {
+  width: 4.3%;
+  background-image: url("../images/Mediumstar.png");
+}
+
+.first-star.small {
+  width: 2.8%;
+  background-image: url("../images/Smallstar.png");
+}
+
+/* Расположение звёзд */
+.first-star:nth-child(1) {
+  left: 6.37%;
+  top: 12.38%;
+}
+.first-star:nth-child(2) {
+  left: 26.38%;
+  top: 7.43%;
+}
+.first-star:nth-child(3) {
+  left: 46.03%;
+  top: 13.13%;
+}
+.first-star:nth-child(4) {
+  left: 62.46%;
+  top: 4.95%;
+}
+.first-star:nth-child(5) {
+  left: 82.78%;
+  top: 15.61%;
+}
+.first-star:nth-child(6) {
+  left: 93.21%;
+  top: 7.43%;
+}
+.first-star:nth-child(7) {
+  left: 16.19%;
+  top: 20.45%;
+}
+.first-star:nth-child(8) {
+  left: 96%;
+  top: 31.75%;
+}
+.first-star:nth-child(9) {
+  left: 10.98%;
+  top: 40.37%;
+}
+.first-star:nth-child(10) {
+  left: 74.89%;
+  top: 38.11%;
+}
+.first-star:nth-child(11) {
+  left: 3.88%;
+  top: 48.65%;
+}
+.first-star:nth-child(12) {
+  left: 89.57%;
+  top: 46.18%;
+}
+.first-star:nth-child(13) {
+  left: 17.53%;
+  top: 59.1%;
+}
+.first-star:nth-child(14) {
+  left: 83.69%;
+  top: 64.26%;
+}
+.first-star:nth-child(15) {
+  left: 37.11%;
+  top: 71.26%;
+}
+.first-star:nth-child(16) {
+  left: 63.49%;
+  top: 75.24%;
+}
+.first-star:nth-child(17) {
+  left: 5.28%;
+  top: 76.43%;
+}
+.first-star:nth-child(18) {
+  left: 78.29%;
+  top: 76.21%;
+}
+.first-star:nth-child(19) {
+  left: 21.47%;
+  top: 78.79%;
+}
+.first-star:nth-child(20) {
+  left: 94.6%;
+  top: 78.9%;
+}
+/* Бегущая лента мастей на первом экране */
+
+.suits-ticker {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 90px;
+  overflow: hidden;
+  z-index: 5;
+  transform: translateY(3px);
+}
+
+.suits-ticker__track {
+  display: flex;
+  width: 200%;
+  animation: suits-move 12s linear infinite;
+}
+
+.suits-ticker__track img {
+  display: block;
+  width: 50%;
+  height: 90px;
+  object-fit: fill;
+  max-width: none;
+  flex: 0 0 50%;
+}
+/* второй экран билет */
+
+.second-screen {
+  position: relative;
   width: 960px;
   height: 540px;
 
-  background-image: url("../images/fonstar2.png");
+  background-image: url("../images/fonbilet.png");
   background-size: 100% 100%;
   background-repeat: no-repeat;
 
   display: flex;
-  justify-content: space-around;
+  justify-content: center;
   align-items: center;
 }
 
-/* звезды */
+/* билетик */
+.ticket-jump {
+  width: 450px;
+  height: auto;
+  animation: ticket-jump 1.2s ease-in-out infinite;
+  position: relative;
+  top: 30px;
+}
 
+/* блок со звездами2 */
+
+.stars {
+  background-image: url("../images/fonstar2.png");
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: nowrap;
+  gap: 0;
+}
+/* звезды */
 .star {
-  width: 195.04px;
-  height: 189.43px;
+  transform: translateX(-45px);
+  width: 28%;
+  height: auto;
+  aspect-ratio: 400 / 400;
+  flex: 0 0 28%;
 
   background-image: url("../images/star2.png");
   background-size: 200% 100%;
   background-repeat: no-repeat;
   background-position-x: 0;
+  justify-content: center;
+}
+/* БЛОК ПАДАЮЩИХ ФИШЕК */
+
+.falling-screen {
+  position: relative;
+  width: 960px;
+  height: 1080px;
+  flex: 0 0 960px;
+  background-color: #96a347;
+  overflow: hidden;
+}
+
+.falling-chips {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.falling-chip {
+  position: absolute;
+  width: 40%;
+  height: auto;
+  opacity: 0;
+}
+/* РАСПОЛОЖЕНИЕ ТРЁХ АНИМАЦИЙ РЯДОМ */
+
+.animation-row {
+  display: flex;
+  flex-direction: row;
+  width: 1920px;
+  height: 1080px;
+  flex: 0 0 1920px;
+  overflow: hidden;
+}
+
+/* ЛЕВАЯ КОЛОНКА: БИЛЕТ + ЗВЁЗДЫ */
+
+.animation-left {
+  display: flex;
+  flex-direction: column;
+  width: 960px;
+  height: 1080px;
+  flex: 0 0 960px;
+  overflow: hidden;
+}
+
+/* ОБЩИЙ ЭКРАН — 1920 × 1080 В ПОЛНОМ МАСШТАБЕ */
+
+.animation-row {
+  display: flex;
+  flex-direction: row;
+
+  width: 100%;
+  max-width: 1920px;
+  aspect-ratio: 16 / 9;
+  height: auto;
+
+  overflow: hidden;
+}
+
+/* ЛЕВАЯ КОЛОНКА */
+
+.animation-left {
+  display: flex;
+  flex-direction: column;
+
+  width: 50%;
+  height: 100%;
+  flex: 0 0 50%;
+  min-width: 0;
+}
+
+/* БИЛЕТ И ЗВЁЗДЫ */
+
+.animation-left .second-screen,
+.animation-left .stars {
+  width: 100%;
+  height: 50%;
+  flex: 0 0 50%;
+  min-width: 0;
+  min-height: 0;
+}
+
+/* ПРАВАЯ КОЛОНКА С ФИШКАМИ */
+
+.falling-screen {
+  position: relative;
+
+  width: 50%;
+  height: 100%;
+  flex: 0 0 50%;
+
+  background-color: #96a347;
+  overflow: hidden;
+}
+/* третий экран с типографией */
+
+.letters-screen {
+  position: relative;
+  width: 100%;
+  max-width: 1920px;
+  aspect-ratio: 1920 / 1084;
+  overflow: hidden;
+  background-color: #b60434;
+}
+
+.letters-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  opacity: 0;
+  animation: letters-change 0.9s steps(1, end) infinite;
+}
+
+.letters-image--1 {
+  animation-delay: 0s;
+}
+
+.letters-image--2 {
+  animation-delay: -1.2s;
+}
+
+.letters-image--3 {
+  animation-delay: -0.6s;
+}
+
+/* четвертый экран — автомат и фишки */
+
+.slot-screen {
+  position: relative;
+  width: 100%;
+  max-width: 1920px;
+  aspect-ratio: 16 / 9;
+
+  background-image: url("../images/orange4.png");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 3%;
+  overflow: hidden;
+}
+
+/* бежевый фон под автоматом */
+
+.slot-screen::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 55%;
+  height: 100%;
+
+  background-image: url("../images/fon3.png");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+
+  z-index: 0;
+}
+
+/* корпус автомата */
+
+.slot-machine {
+  position: relative;
+  z-index: 1;
+  width: 47%;
+  flex: 0 0 47%;
+  transform: translate(15px, 50px);
+}
+
+.slot-body {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* окошки с цифрами */
+
+.reel-window {
+  position: absolute;
+  top: 20.5%;
+  height: 61%;
+  overflow: hidden;
+}
+.reel-track {
+  transform: translateY(5px);
+}
+
+/* расположение трех барабанов */
+
+.reel-window--1 {
+  left: 14%;
+  width: 19%;
+}
+
+.reel-window--2 {
+  left: 35%;
+  width: 19%;
+}
+
+.reel-window--3 {
+  left: 56.2%;
+  width: 19%;
+}
+
+/* вертикальная лента семерок */
+
+.reel-track {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 400%;
+}
+
+/* изображения семерок */
+
+.reel-track img {
+  display: block;
+  width: 60% !important;
+  height: 25%;
+  flex: 0 0 25%;
+  object-fit: contain;
+  align-self: center;
+}
+
+/* салют */
+
+/* Контейнер салюта */
+
+.slot-fireworks {
+  position: absolute;
+  z-index: 5;
+  width: 55%;
+  aspect-ratio: 1 / 1;
+  left: 20%;
+  top: -95%;
+  pointer-events: none;
+}
+
+/* Кадры салюта */
+
+.firework-frame {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  object-fit: contain;
+  opacity: 0;
+}
+
+/* Последовательное переключение кадров */
+
+.frame-1 {
+  animation: firework-1 2s infinite;
+}
+.frame-2 {
+  animation: firework-2 2s infinite;
+}
+.frame-3 {
+  animation: firework-3 2s infinite;
+}
+.frame-4 {
+  animation: firework-4 2s infinite;
+}
+.frame-5 {
+  animation: firework-5 2s infinite;
+}
+.frame-6 {
+  animation: firework-6 2s infinite;
+}
+.frame-7 {
+  animation: firework-7 2s infinite;
+}
+
+@keyframes firework-1 {
+  0%,
+  40%,
+  43%,
+  100% {
+    opacity: 0;
+  }
+  41%,
+  42% {
+    opacity: 1;
+  }
+}
+
+@keyframes firework-2 {
+  0%,
+  43%,
+  46%,
+  100% {
+    opacity: 0;
+  }
+  44%,
+  45% {
+    opacity: 1;
+  }
+}
+
+@keyframes firework-3 {
+  0%,
+  46%,
+  49%,
+  100% {
+    opacity: 0;
+  }
+  47%,
+  48% {
+    opacity: 1;
+  }
+}
+
+@keyframes firework-4 {
+  0%,
+  49%,
+  52%,
+  100% {
+    opacity: 0;
+  }
+  50%,
+  51% {
+    opacity: 1;
+  }
+}
+
+@keyframes firework-5 {
+  0%,
+  52%,
+  55%,
+  100% {
+    opacity: 0;
+  }
+  53%,
+  54% {
+    opacity: 1;
+  }
+}
+
+@keyframes firework-6 {
+  0%,
+  55%,
+  58%,
+  100% {
+    opacity: 0;
+  }
+  56%,
+  57% {
+    opacity: 1;
+  }
+}
+
+@keyframes firework-7 {
+  0%,
+  58%,
+  65%,
+  100% {
+    opacity: 0;
+  }
+  59%,
+  64% {
+    opacity: 1;
+  }
+}
+/* блок с фишками */
+
+.chips-grid {
+  position: relative;
+  z-index: 1;
+
+  width: 38%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  justify-items: center;
+  align-items: center;
+}
+
+/* отдельная фишка */
+
+.chip {
+  position: relative;
+  width: 100%;
+  max-width: 220px;
+  aspect-ratio: 1 / 1;
+  cursor: pointer;
+}
+
+/* изображения фишек */
+
+.chip img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  object-fit: contain;
+}
+
+/* обычное состояние */
+
+.chip__normal {
+  display: block;
+}
+
+/* состояние при наведении */
+
+.chip__hover {
+  display: none;
+}
+
+.chip:hover .chip__normal {
+  display: none;
+}
+
+.chip:hover .chip__hover {
+  display: block;
+}
+/* ЭКРАН С БИЛЕТНЫМ АВТОМАТОМ И КОЛЕСОМ */
+
+.wheel-ticket-screen {
+  position: relative;
+  display: flex;
+  width: 100%;
+  max-width: 1920px;
+  aspect-ratio: 1920 / 1075;
+  overflow: hidden;
+}
+
+/* ЛЕВАЯ ЧАСТЬ — ЗЕЛЁНЫЙ ФОН */
+
+.ticket-screen {
+  position: relative;
+  width: 38.8542%;
+  height: 100%;
+  flex: 0 0 38.8542%;
+  overflow: hidden;
+}
+
+.ticket-background {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+/* БИЛЕТНЫЙ АВТОМАТ */
+
+.ticket-machine {
+  position: absolute;
+  left: 10%;
+  top: 15%;
+  width: 30%;
+  height: 75%;
+  overflow: visible;
+}
+
+/* ОКНО, В КОТОРОМ ДВИГАЮТСЯ БИЛЕТЫ */
+
+.ticket-window {
+  position: absolute;
+  left: 0;
+  top: 20%;
+  width: 100%;
+  height: 80%;
+  overflow: visible;
+}
+
+/* ОТДЕЛЬНЫЕ БИЛЕТЫ */
+
+.machine-ticket {
+  position: absolute;
+  z-index: 5;
+
+  left: 102%;
+  top: -34.3%;
+
+  display: block;
+  width: 55%;
+  height: auto;
+  max-width: none;
+
+  object-fit: contain;
+}
+
+/* ОРАНЖЕВАЯ ПРОРЕЗЬ */
+
+.ticket-slot {
+  position: absolute;
+  z-index: 4;
+  left: 130%;
+  top: -15%;
+  transform: translateX(-50%);
+  width: 200%;
+  height: auto;
+  pointer-events: none;
+}
+
+/* ПРАВАЯ ЧАСТЬ — КОЛЕСО */
+
+.wheel-screen {
+  position: relative;
+  width: 61.1458%;
+  height: 100%;
+  flex: 0 0 61.1458%;
+}
+
+.wheel-background,
+.wheel-image,
+.wheel-pointer {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.wheel-background {
+  z-index: 0;
+}
+
+.wheel-image {
+  z-index: 1;
+}
+
+.wheel-pointer {
+  z-index: 2;
+  pointer-events: none;
+}
+/* СПРАВА — КРАСНЫЙ ФОН И КОЛЕСО */
+
+.wheel-screen {
+  position: relative;
+  width: 61.1458%;
+  height: 100%;
+  flex: 0 0 61.1458%;
+}
+
+.wheel-background,
+.wheel-image,
+.wheel-pointer {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.wheel-background {
+  z-index: 0;
+}
+
+.wheel-image {
+  z-index: 1;
+}
+
+.wheel-pointer {
+  z-index: 2;
+  pointer-events: none;
+}
+/* ЭКРАН С АНИМАЦИЕЙ КРАНА */
+.crane-screen {
+  position: relative;
+  width: 100%;
+  max-width: 1920px;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  overflow: hidden;
+
+  background-image: url("../images/fon6.png");
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Кран */
+
+.crane {
+  position: absolute;
+  z-index: 2;
+
+  width: 300px;
+  height: 400px;
+
+  left: 650px;
+  top: -250px;
+
+  background-image: url("../images/kran.png");
+  background-size: 300% 100%;
+  background-repeat: no-repeat;
+  background-position: 0 0;
+
+  animation:
+    crane-move 6s ease-in-out infinite,
+    crane-claw 6s steps(1) infinite;
+}
+.crane {
+  z-index: 2;
+}
+
+/* Обёртка движется вместе с краном */
+.crane-letter-wrap {
+  position: absolute;
+  z-index: 3;
+
+  left: 710px;
+  top: 100px;
+
+  animation: letter-wrap-move 6s ease-in-out infinite;
+}
+
+/* Сама буква */
+.crane-letter {
+  display: block;
+  width: 180px;
+  height: auto;
+
+  animation: letter-drop 6s ease-in-out infinite;
+}
+
+/* Движение крана вниз и вверх */
+@keyframes crane-move {
+  0%,
+  10% {
+    transform: translateY(0);
+  }
+
+  35%,
+  65% {
+    transform: translateY(140px);
+  }
+
+  90%,
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* Переключение кадров спрайта */
+@keyframes crane-claw {
+  0%,
+  35% {
+    background-position: 0 0;
+  }
+
+  40%,
+  60% {
+    background-position: 50% 0;
+  }
+
+  65%,
+  100% {
+    background-position: 100% 0;
+  }
+}
+
+/* Падение буквы */
+@keyframes letter-drop {
+  0%,
+  40% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  55%,
+  100% {
+    transform: translateY(180px);
+    opacity: 1;
+  }
+}
+@keyframes letter-wrap-move {
+  0%,
+  10% {
+    transform: translateY(0);
+  }
+
+  35%,
+  65%,
+  90%,
+  100% {
+    transform: translateY(140px);
+  }
 }
