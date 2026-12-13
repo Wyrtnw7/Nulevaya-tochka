@@ -5,47 +5,67 @@
 
 /* =========================================
    ПЛАНШЕТ: 601–1024 PX
+   МАКЕТ: 1024 × 5203
 ========================================= */
 
 @media screen and (min-width: 601px) and (max-width: 1024px) {
-  /* ПЕРВЫЙ ЭКРАН */
+  /* 1. ЗВЁЗДЫ И ЛЕНТА МАСТЕЙ
+     1024 × 576 */
 
   .first-screen {
     width: 100%;
+    max-width: none;
     aspect-ratio: 16 / 9;
   }
 
   .suits-ticker {
-    height: 6vw;
+    height: 4.6875vw;
   }
 
   .suits-ticker__track img {
-    height: 6vw;
+    height: 4.6875vw;
   }
 
-  /* БИЛЕТ, ЗВЁЗДЫ И ПАДАЮЩИЕ ФИШКИ */
+  /* 2 И 3. БИЛЕТ, ЗВЁЗДЫ И ПАДАЮЩИЕ ФИШКИ
+     БИЛЕТ И ЗВЁЗДЫ: 1024 × 288 КАЖДЫЙ
+     ФИШКИ: 1024 × 1152 */
 
   .animation-row {
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows:
+      calc(100vw * 576 / 1024)
+      calc(100vw * 1152 / 1024);
+
     width: 100%;
-    max-width: 100%;
+    max-width: none;
     height: auto;
     aspect-ratio: auto;
+    overflow: hidden;
   }
 
   .animation-left {
+    grid-column: 1;
+    grid-row: 1;
+
+    display: flex;
+    flex-direction: column;
+
     width: 100%;
-    height: auto;
+    height: 100%;
     flex: none;
+    min-width: 0;
+    overflow: hidden;
   }
 
   .animation-left .second-screen,
   .animation-left .stars {
     width: 100%;
-    height: auto;
-    flex: none;
-    aspect-ratio: 16 / 9;
+    height: 50%;
+    flex: 0 0 50%;
+    min-width: 0;
+    min-height: 0;
+    aspect-ratio: auto;
   }
 
   .second-screen {
@@ -68,17 +88,23 @@
   }
 
   .falling-screen {
+    grid-column: 1;
+    grid-row: 2;
+
     width: 100%;
-    height: auto;
+    height: 100%;
     flex: none;
-    aspect-ratio: 16 / 9;
+    aspect-ratio: auto;
+    overflow: hidden;
   }
 
-  /* ТИПОГРАФИКА */
+  /* 4. ТИПОГРАФИКА
+     1024 × 616 */
 
   .letters-screen {
     width: 100%;
-    aspect-ratio: 1024 / 615;
+    max-width: none;
+    aspect-ratio: 1024 / 616;
   }
 
   .letters-image {
@@ -89,81 +115,159 @@
     display: block;
   }
 
-  /* АВТОМАТ И ФИШКИ */
+  .letters-image.tablet-letters:nth-of-type(4) {
+    animation-delay: 0s;
+  }
+
+  .letters-image.tablet-letters:nth-of-type(5) {
+    animation-delay: -1.2s;
+  }
+
+  .letters-image.tablet-letters:nth-of-type(6) {
+    animation-delay: -0.6s;
+  }
+
+  /* 5 И 6. АВТОМАТ И ФИШКИ
+     АВТОМАТ: 1024 × 576
+     ФИШКИ: 1024 × 576 */
 
   .slot-screen {
+    display: grid;
+
+    grid-template-columns: 100%;
+    grid-template-rows:
+      calc(100vw * 576 / 1024)
+      calc(100vw * 576 / 1024);
+
     width: 100%;
+    max-width: none;
     height: auto;
     aspect-ratio: auto;
-    flex-direction: column;
-    justify-content: flex-start;
+
+    padding: 0;
     gap: 0;
-    padding: 5% 0;
+    justify-content: stretch;
+    align-items: center;
+    overflow: hidden;
   }
 
   .slot-screen::before {
+    top: 0;
+    left: 0;
     width: 100%;
     height: 50%;
   }
 
   .slot-machine {
+    grid-column: 1;
+    grid-row: 1;
+
     width: 65%;
     flex: none;
     transform: none;
-    margin: 3% auto;
+    margin: 0 auto;
+    align-self: center;
+  }
+
+  .slot-fireworks {
+    width: 55%;
+    left: 20%;
   }
 
   .chips-grid {
+    grid-column: 1;
+    grid-row: 2;
+
     width: 75%;
-    grid-template-columns: repeat(3, 1fr);
+    height: 100%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 3vw;
-    margin: 5% auto;
+    margin: 0 auto;
+    align-content: center;
   }
 
   .chip {
     max-width: none;
   }
 
-  /* БИЛЕТНЫЙ АВТОМАТ И КОЛЕСО */
+  /* 7. БИЛЕТНАЯ ЛЕНТА СЛЕВА, КОЛЕСО СПРАВА
+     1024 × 554 */
 
   .wheel-ticket-screen {
+    display: flex;
+    flex-direction: row;
+
     width: 100%;
+    max-width: none;
     height: auto;
-    aspect-ratio: auto;
-    flex-direction: column;
+    aspect-ratio: 1024 / 554;
+    overflow: hidden;
   }
 
-  .ticket-screen,
+  .ticket-screen {
+    order: 0;
+    width: 38.8542%;
+    height: 100%;
+    flex: 0 0 38.8542%;
+  }
+
   .wheel-screen {
-    width: 100%;
-    height: auto;
-    flex: none;
-    aspect-ratio: 16 / 9;
+    order: 0;
+    width: 61.1458%;
+    height: 100%;
+    flex: 0 0 61.1458%;
   }
 
   .ticket-background {
     width: 100%;
     height: 100%;
+    object-fit: fill;
   }
 
-  /* КРАН */
+  /* 8. КРАН
+     1024 × 577 */
 
   .crane-screen {
     width: 100%;
-    aspect-ratio: 16 / 9;
+    max-width: none;
+    aspect-ratio: 1024 / 577;
+    height: auto;
+    overflow: hidden;
+  }
+
+  .crane {
+    width: 15.625%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    left: 33.85%;
+    top: -23.15%;
+    background-size: 300% 100%;
+  }
+
+  .crane-letter-wrap {
+    left: 36.98%;
+    top: 9.26%;
+  }
+
+  .crane-letter {
+    width: 9.375%;
   }
 }
 
 /* =========================================
    ТЕЛЕФОН: ДО 600 PX
+   МАКЕТ: 412 × 4434
 ========================================= */
 
 @media screen and (max-width: 600px) {
-  /* ПЕРВЫЙ ЭКРАН */
+  /* 1. ЗВЁЗДЫ И ЛЕНТА МАСТЕЙ
+     412 × 595 */
 
   .first-screen {
     width: 100%;
-    aspect-ratio: 414 / 736;
+    max-width: none;
+    height: auto;
+    aspect-ratio: 412 / 595;
   }
 
   .first-star.big {
@@ -179,36 +283,56 @@
   }
 
   .suits-ticker {
-    height: 9vw;
+    height: 4.6875vw;
   }
 
   .suits-ticker__track img {
-    height: 9vw;
+    height: 4.6875vw;
   }
 
-  /* БИЛЕТ, ЗВЁЗДЫ И ФИШКИ */
+  /* 2. БИЛЕТ И ЗВЁЗДЫ
+     412 × 596 */
 
   .animation-row {
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows:
+      calc(100vw * 596 / 412)
+      calc(100vw * 464 / 412);
+
     width: 100%;
-    max-width: 100%;
+    max-width: none;
     height: auto;
     aspect-ratio: auto;
+    overflow: hidden;
   }
 
   .animation-left {
+    grid-column: 1;
+    grid-row: 1;
+
+    display: flex;
+    flex-direction: column;
+
     width: 100%;
-    height: auto;
+    height: 100%;
     flex: none;
+    min-width: 0;
+    overflow: hidden;
   }
 
   .animation-left .second-screen,
   .animation-left .stars {
     width: 100%;
-    height: auto;
-    flex: none;
-    aspect-ratio: 16 / 9;
+    height: 50%;
+    flex: 0 0 50%;
+    min-width: 0;
+    min-height: 0;
+    aspect-ratio: auto;
+  }
+
+  .second-screen {
+    background-size: 100% 100%;
   }
 
   .ticket-jump {
@@ -226,18 +350,28 @@
     transform: none;
   }
 
+  /* 3. ПАДАЮЩИЕ ФИШКИ
+     412 × 464 */
+
   .falling-screen {
+    grid-column: 1;
+    grid-row: 2;
+
     width: 100%;
-    height: auto;
+    height: 100%;
     flex: none;
-    aspect-ratio: 16 / 9;
+    aspect-ratio: auto;
+    overflow: hidden;
   }
 
-  /* ТИПОГРАФИКА */
+  /* 4. ТИПОГРАФИКА
+     412 × 232 */
 
   .letters-screen {
     width: 100%;
-    aspect-ratio: 414 / 231;
+    max-width: none;
+    height: auto;
+    aspect-ratio: 412 / 232;
   }
 
   .letters-image {
@@ -248,71 +382,142 @@
     display: block;
   }
 
-  /* АВТОМАТ И ФИШКИ */
+  /* 5 И 6. ФИШКИ И АВТОМАТ
+     ФИШКИ: 412 × 596
+     АВТОМАТ: 412 × 385 */
 
   .slot-screen {
+    display: grid;
+
+    grid-template-columns: 100%;
+    grid-template-rows:
+      calc(100vw * 596 / 412)
+      calc(100vw * 385 / 412);
+
     width: 100%;
+    max-width: none;
     height: auto;
     aspect-ratio: auto;
-    flex-direction: column;
-    justify-content: flex-start;
+
+    padding: 0;
     gap: 0;
-    padding: 6% 0;
+    align-items: center;
+    justify-content: stretch;
+    overflow: hidden;
   }
 
   .slot-screen::before {
+    top: calc(100% * 596 / 981);
+    left: 0;
     width: 100%;
-    height: 50%;
+    height: calc(100% * 385 / 981);
   }
 
   .slot-machine {
+    grid-column: 1;
+    grid-row: 2;
+
     width: 90%;
+    height: auto;
     flex: none;
     transform: none;
-    margin: 4% auto;
+    margin: 0 auto;
+    align-self: center;
+  }
+
+  .slot-fireworks {
+    width: 55%;
+    left: 20%;
   }
 
   .chips-grid {
+    grid-column: 1;
+    grid-row: 1;
+
     width: 88%;
-    grid-template-columns: repeat(2, 1fr);
+    height: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 4vw;
-    margin: 6% auto;
+    margin: 0 auto;
+    align-content: center;
   }
 
   .chip {
+    width: 100%;
     max-width: none;
   }
 
-  /* БИЛЕТНЫЙ АВТОМАТ И КОЛЕСО */
+  /* 7. КОЛЕСО
+     412 × 393 */
+
+  /* 8. БИЛЕТНАЯ ЛЕНТА
+     412 × 596 */
 
   .wheel-ticket-screen {
+    display: flex;
+    flex-direction: column;
+
     width: 100%;
+    max-width: none;
     height: auto;
     aspect-ratio: auto;
-    flex-direction: column;
+    overflow: hidden;
   }
 
-  .ticket-screen,
   .wheel-screen {
+    order: 1;
+
     width: 100%;
     height: auto;
     flex: none;
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 412 / 393;
+  }
+
+  .ticket-screen {
+    order: 2;
+
+    width: 100%;
+    height: auto;
+    flex: none;
+    aspect-ratio: 412 / 596;
   }
 
   .ticket-background {
     width: 100%;
     height: 100%;
+    object-fit: fill;
   }
 
-  /* КРАН */
+  /* 9. КРАН
+     412 × 577 */
 
   .crane-screen {
     width: 100%;
-    aspect-ratio: 16 / 9;
+    max-width: none;
+    height: auto;
+    aspect-ratio: 412 / 577;
+    overflow: hidden;
   }
 
-  /* НАЖАТИЕ НА ФИШКИ */
+  .crane {
+    width: 15.625%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    left: 33.85%;
+    top: -23.15%;
+    background-size: 300% 100%;
+  }
+
+  .crane-letter-wrap {
+    left: 36.98%;
+    top: 9.26%;
+  }
+
+  .crane-letter {
+    width: 9.375%;
+  }
+
+  /* КАСАНИЕ ФИШЕК */
 
   .chip:active .chip__normal {
     display: none;
