@@ -527,3 +527,23 @@
     display: block;
   }
 }
+
+@media screen and (max-width: 600px) {
+  /* Автомат опускаем ниже */
+  .slot-machine {
+    transform: translateY(5%);
+  }
+
+  /* Салют ограничиваем областью автомата */
+  .slot-screen {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .slot-fireworks {
+    top: 0;
+    max-height: 45%;
+    object-fit: contain;
+    overflow: hidden;
+  }
+}
