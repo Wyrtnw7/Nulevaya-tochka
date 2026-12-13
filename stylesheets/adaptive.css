@@ -1,0 +1,324 @@
+/* =========================================
+   АДАПТИВ САЙТА «НУЛЕВАЯ ТОЧКА»
+   DESKTOP НЕ ИЗМЕНЯЕТСЯ
+========================================= */
+
+/* =========================================
+   ПЛАНШЕТ: 601–1024 PX
+========================================= */
+
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+  /* ПЕРВЫЙ ЭКРАН */
+
+  .first-screen {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+  }
+
+  .suits-ticker {
+    height: 6vw;
+  }
+
+  .suits-ticker__track img {
+    height: 6vw;
+  }
+
+  /* БИЛЕТ, ЗВЁЗДЫ И ПАДАЮЩИЕ ФИШКИ */
+
+  .animation-row {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+  }
+
+  .animation-left {
+    width: 100%;
+    height: auto;
+    flex: none;
+  }
+
+  .animation-left .second-screen,
+  .animation-left .stars {
+    width: 100%;
+    height: auto;
+    flex: none;
+    aspect-ratio: 16 / 9;
+  }
+
+  .second-screen {
+    background-size: 100% 100%;
+  }
+
+  .ticket-jump {
+    width: 46%;
+    top: 3%;
+  }
+
+  .stars {
+    background-size: 100% 100%;
+  }
+
+  .star {
+    width: 22%;
+    flex: 0 0 22%;
+    transform: none;
+  }
+
+  .falling-screen {
+    width: 100%;
+    height: auto;
+    flex: none;
+    aspect-ratio: 16 / 9;
+  }
+
+  /* ТИПОГРАФИКА */
+
+  .letters-screen {
+    width: 100%;
+    aspect-ratio: 1024 / 615;
+  }
+
+  .letters-image {
+    display: none;
+  }
+
+  .letters-image.tablet-letters {
+    display: block;
+  }
+
+  /* АВТОМАТ И ФИШКИ */
+
+  .slot-screen {
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 0;
+    padding: 5% 0;
+  }
+
+  .slot-screen::before {
+    width: 100%;
+    height: 50%;
+  }
+
+  .slot-machine {
+    width: 65%;
+    flex: none;
+    transform: none;
+    margin: 3% auto;
+  }
+
+  .chips-grid {
+    width: 75%;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3vw;
+    margin: 5% auto;
+  }
+
+  .chip {
+    max-width: none;
+  }
+
+  /* БИЛЕТНЫЙ АВТОМАТ И КОЛЕСО */
+
+  .wheel-ticket-screen {
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    flex-direction: column;
+  }
+
+  .ticket-screen,
+  .wheel-screen {
+    width: 100%;
+    height: auto;
+    flex: none;
+    aspect-ratio: 16 / 9;
+  }
+
+  .ticket-background {
+    width: 100%;
+    height: 100%;
+  }
+
+  /* КРАН */
+
+  .crane-screen {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+  }
+}
+
+/* =========================================
+   ТЕЛЕФОН: ДО 600 PX
+========================================= */
+
+@media screen and (max-width: 600px) {
+  /* ПЕРВЫЙ ЭКРАН */
+
+  .first-screen {
+    width: 100%;
+    aspect-ratio: 414 / 736;
+  }
+
+  .first-star.big {
+    width: 9%;
+  }
+
+  .first-star.medium {
+    width: 6%;
+  }
+
+  .first-star.small {
+    width: 4%;
+  }
+
+  .suits-ticker {
+    height: 9vw;
+  }
+
+  .suits-ticker__track img {
+    height: 9vw;
+  }
+
+  /* БИЛЕТ, ЗВЁЗДЫ И ФИШКИ */
+
+  .animation-row {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+  }
+
+  .animation-left {
+    width: 100%;
+    height: auto;
+    flex: none;
+  }
+
+  .animation-left .second-screen,
+  .animation-left .stars {
+    width: 100%;
+    height: auto;
+    flex: none;
+    aspect-ratio: 16 / 9;
+  }
+
+  .ticket-jump {
+    width: 55%;
+    top: 3%;
+  }
+
+  .stars {
+    background-size: 100% 100%;
+  }
+
+  .star {
+    width: 22%;
+    flex: 0 0 22%;
+    transform: none;
+  }
+
+  .falling-screen {
+    width: 100%;
+    height: auto;
+    flex: none;
+    aspect-ratio: 16 / 9;
+  }
+
+  /* ТИПОГРАФИКА */
+
+  .letters-screen {
+    width: 100%;
+    aspect-ratio: 414 / 231;
+  }
+
+  .letters-image {
+    display: none;
+  }
+
+  .letters-image.mobile-letters {
+    display: block;
+  }
+
+  /* АВТОМАТ И ФИШКИ */
+
+  .slot-screen {
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 0;
+    padding: 6% 0;
+  }
+
+  .slot-screen::before {
+    width: 100%;
+    height: 50%;
+  }
+
+  .slot-machine {
+    width: 90%;
+    flex: none;
+    transform: none;
+    margin: 4% auto;
+  }
+
+  .chips-grid {
+    width: 88%;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4vw;
+    margin: 6% auto;
+  }
+
+  .chip {
+    max-width: none;
+  }
+
+  /* БИЛЕТНЫЙ АВТОМАТ И КОЛЕСО */
+
+  .wheel-ticket-screen {
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    flex-direction: column;
+  }
+
+  .ticket-screen,
+  .wheel-screen {
+    width: 100%;
+    height: auto;
+    flex: none;
+    aspect-ratio: 16 / 9;
+  }
+
+  .ticket-background {
+    width: 100%;
+    height: 100%;
+  }
+
+  /* КРАН */
+
+  .crane-screen {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+  }
+
+  /* НАЖАТИЕ НА ФИШКИ */
+
+  .chip:active .chip__normal {
+    display: none;
+  }
+
+  .chip:active .chip__hover {
+    display: block;
+  }
+}
