@@ -723,3 +723,9 @@
     animation-delay: -0.6s;
   }
 }
+/* Скрываем мобильную типографику на планшетах и компьютерах */
+@media screen and (min-width: 601px) {
+  .letters-screen--mobile {
+    display: none !important;
+  }
+}
