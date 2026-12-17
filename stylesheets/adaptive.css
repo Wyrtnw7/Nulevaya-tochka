@@ -723,9 +723,36 @@
     animation-delay: -0.6s;
   }
 }
-/* Скрываем мобильную типографику на планшетах и компьютерах */
-@media screen and (min-width: 601px) {
+/* ДЕСКТОП: только десктопная типографика */
+@media screen and (min-width: 1025px) {
+  .letters-screen {
+    display: block;
+  }
+
+  .letters-screen--tablet,
   .letters-screen--mobile {
     display: none !important;
+  }
+}
+
+/* ПЛАНШЕТ: только планшетная типографика */
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+  .letters-screen:not(.letters-screen--tablet) {
+    display: none !important;
+  }
+
+  .letters-screen--tablet {
+    display: block !important;
+  }
+}
+
+/* ТЕЛЕФОН: только мобильная типографика */
+@media screen and (max-width: 600px) {
+  .letters-screen:not(.letters-screen--mobile) {
+    display: none !important;
+  }
+
+  .letters-screen--mobile {
+    display: block !important;
   }
 }
