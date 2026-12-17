@@ -1,13 +1,3 @@
-/* =========================================
-   АДАПТИВ САЙТА «НУЛЕВАЯ ТОЧКА»
-   DESKTOP НЕ ИЗМЕНЯЕТСЯ
-========================================= */
-
-/* =========================================
-   ПЛАНШЕТ: 601–1024 PX
-   МАКЕТ: 1024 × 5203
-========================================= */
-
 @media screen and (min-width: 601px) and (max-width: 1024px) {
   /* 1. ЗВЁЗДЫ И ЛЕНТА МАСТЕЙ
      1024 × 576 */
@@ -24,6 +14,32 @@
 
   .suits-ticker__track img {
     height: 4.6875vw;
+  }
+  @media screen and (min-width: 601px) and (max-width: 1024px) {
+    .suits-ticker {
+      height: 48px;
+      overflow: hidden;
+    }
+
+    .suits-ticker__track {
+      display: flex;
+      width: max-content;
+      height: 100%;
+      justify-content: flex-start;
+      animation-name: suits-move;
+      animation-duration: 12s;
+      animation-timing-function: linear;
+      animation-iteration-count: infinite;
+    }
+
+    .suits-ticker__track img {
+      display: block;
+      width: auto;
+      height: 100%;
+      max-width: none;
+      flex: 0 0 auto;
+      object-fit: contain;
+    }
   }
 
   /* 2 И 3. БИЛЕТ, ЗВЁЗДЫ И ПАДАЮЩИЕ ФИШКИ
@@ -73,8 +89,8 @@
   }
 
   .ticket-jump {
-    width: 46%;
-    top: 3%;
+    width: 25%;
+    top: 7%;
   }
 
   .stars {
@@ -101,30 +117,9 @@
   /* 4. ТИПОГРАФИКА
      1024 × 616 */
 
-  .letters-screen {
-    width: 100%;
-    max-width: none;
-    aspect-ratio: 1024 / 616;
-  }
-
-  .letters-image {
-    display: none;
-  }
-
+  /* Анимация типографики на планшете */
   .letters-image.tablet-letters {
     display: block;
-  }
-
-  .letters-image.tablet-letters:nth-of-type(4) {
-    animation-delay: 0s;
-  }
-
-  .letters-image.tablet-letters:nth-of-type(5) {
-    animation-delay: -1.2s;
-  }
-
-  .letters-image.tablet-letters:nth-of-type(6) {
-    animation-delay: -0.6s;
   }
 
   /* 5 И 6. АВТОМАТ И ФИШКИ
@@ -167,11 +162,14 @@
     transform: none;
     margin: 0 auto;
     align-self: center;
+    transform: translateY(16%);
   }
 
   .slot-fireworks {
-    width: 55%;
+    width: 40%;
     left: 20%;
+    top: -67%;
+    left: 25%;
   }
 
   .chips-grid {
@@ -236,21 +234,21 @@
   }
 
   .crane {
-    width: 15.625%;
+    width: 30%;
     height: auto;
     aspect-ratio: 3 / 4;
-    left: 33.85%;
-    top: -23.15%;
+    left: 45%;
+    top: -45%;
     background-size: 300% 100%;
   }
 
   .crane-letter-wrap {
-    left: 36.98%;
+    left: 54%;
     top: 9.26%;
   }
 
   .crane-letter {
-    width: 9.375%;
+    width: 60%;
   }
 }
 
@@ -262,6 +260,13 @@
 @media screen and (max-width: 600px) {
   /* 1. ЗВЁЗДЫ И ЛЕНТА МАСТЕЙ
      412 × 595 */
+
+  .first-screen {
+    background-image: url("../images/z1.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
 
   .first-screen {
     width: 100%;
@@ -281,13 +286,119 @@
   .first-star.small {
     width: 4%;
   }
+  .suits-ticker__track img {
+    height: 15vw;
+    width: auto;
+    object-fit: contain;
+    flex: 0 0 auto;
+  }
 
   .suits-ticker {
-    height: 4.6875vw;
+    height: 15vw;
   }
 
   .suits-ticker__track img {
-    height: 4.6875vw;
+    height: 15vw;
+  }
+  .suits-ticker__track {
+    height: 15vw;
+  }
+  /* Дополнительные звёзды только для мобильной версии */
+
+  .mobile-star {
+    display: none;
+  }
+
+  @media screen and (max-width: 600px) {
+    .mobile-star {
+      display: block;
+    }
+
+    .mobile-star:nth-last-child(8) {
+      top: 12%;
+      left: 18%;
+    }
+
+    .mobile-star:nth-last-child(7) {
+      top: 25%;
+      right: 12%;
+    }
+
+    .mobile-star:nth-last-child(6) {
+      top: 38%;
+      left: 8%;
+    }
+
+    .mobile-star:nth-last-child(5) {
+      top: 48%;
+      right: 20%;
+    }
+
+    .mobile-star:nth-last-child(4) {
+      top: 62%;
+      left: 25%;
+    }
+
+    .mobile-star:nth-last-child(3) {
+      top: 72%;
+      right: 8%;
+    }
+
+    .mobile-star:nth-last-child(2) {
+      top: 82%;
+      left: 12%;
+    }
+
+    .mobile-star:nth-last-child(1) {
+      top: 90%;
+      right: 30%;
+    }
+  }
+
+  @media screen and (max-width: 600px) {
+    .mobile-star {
+      display: block;
+    }
+
+    .mobile-star:nth-last-child(8) {
+      top: 12%;
+      left: 18%;
+    }
+
+    .mobile-star:nth-last-child(7) {
+      top: 25%;
+      right: 12%;
+    }
+
+    .mobile-star:nth-last-child(6) {
+      top: 38%;
+      left: 8%;
+    }
+
+    .mobile-star:nth-last-child(5) {
+      top: 48%;
+      right: 20%;
+    }
+
+    .mobile-star:nth-last-child(4) {
+      top: 62%;
+      left: 25%;
+    }
+
+    .mobile-star:nth-last-child(3) {
+      top: 72%;
+      right: 8%;
+    }
+
+    .mobile-star:nth-last-child(2) {
+      top: 82%;
+      left: 12%;
+    }
+
+    .mobile-star:nth-last-child(1) {
+      top: 90%;
+      right: 30%;
+    }
   }
 
   /* 2. БИЛЕТ И ЗВЁЗДЫ
@@ -349,6 +460,10 @@
     flex: 0 0 22%;
     transform: none;
   }
+  .stars .star {
+    width: 24%;
+    flex: 0 0 24%;
+  }
 
   /* 3. ПАДАЮЩИЕ ФИШКИ
      412 × 464 */
@@ -380,6 +495,30 @@
 
   .letters-image.mobile-letters {
     display: block;
+  }
+  .letters-screen--mobile {
+    display: none;
+  }
+
+  @media screen and (max-width: 600px) {
+    .letters-screen:not(.letters-screen--mobile) {
+      display: none;
+    }
+
+    .letters-screen--mobile {
+      display: block;
+      width: 100%;
+      aspect-ratio: 412 / 232;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .letters-screen--mobile .letters-image {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
   }
 
   /* 5 И 6. ФИШКИ И АВТОМАТ
@@ -420,7 +559,7 @@
     width: 90%;
     height: auto;
     flex: none;
-    transform: none;
+    transform: translateY(50px);
     margin: 0 auto;
     align-self: center;
   }
@@ -428,6 +567,7 @@
   .slot-fireworks {
     width: 55%;
     left: 20%;
+    top: 5%;
   }
 
   .chips-grid {
@@ -497,24 +637,29 @@
     height: auto;
     aspect-ratio: 412 / 577;
     overflow: hidden;
+
+    background-image: url("../images/fonm.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
   }
 
   .crane {
-    width: 15.625%;
+    width: 45%;
     height: auto;
     aspect-ratio: 3 / 4;
     left: 33.85%;
-    top: -23.15%;
+    top: -35%;
     background-size: 300% 100%;
   }
 
   .crane-letter-wrap {
-    left: 36.98%;
-    top: 9.26%;
+    left: 45%;
+    top: 2%;
   }
 
   .crane-letter {
-    width: 9.375%;
+    width: 40%;
   }
 
   /* КАСАНИЕ ФИШЕК */
@@ -531,7 +676,7 @@
 @media screen and (max-width: 600px) {
   /* Автомат опускаем ниже */
   .slot-machine {
-    transform: translateY(5%);
+    transform: translateY(30%);
   }
 
   /* Салют ограничиваем областью автомата */
@@ -541,9 +686,40 @@
   }
 
   .slot-fireworks {
-    top: 0;
+    top: -60%;
     max-height: 45%;
     object-fit: contain;
     overflow: hidden;
+  }
+}
+/* По умолчанию планшетный блок скрыт */
+.letters-screen--tablet {
+  display: none !important;
+}
+
+/* Планшет */
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+  .letters-screen:not(.letters-screen--tablet) {
+    display: none !important;
+  }
+
+  .letters-screen--tablet {
+    display: block !important;
+  }
+
+  .letters-screen--tablet .tablet-letters {
+    display: block;
+  }
+
+  .letters-screen--tablet .tablet-letters--1 {
+    animation-delay: 0s;
+  }
+
+  .letters-screen--tablet .tablet-letters--2 {
+    animation-delay: -0.3s;
+  }
+
+  .letters-screen--tablet .tablet-letters--3 {
+    animation-delay: -0.6s;
   }
 }

@@ -33,8 +33,9 @@
 }
 @keyframes suits-move {
   from {
-    transform: translateX(-50%);
+    transform: translateX(-33.333333%);
   }
+
   to {
     transform: translateX(0);
   }
@@ -336,34 +337,34 @@
   }
 }
 
-/* ЦИКЛИЧНЫЙ ВЫЕЗД ШЕСТИ БИЛЕТОВ */
+/* билетная лента */
 
 .machine-ticket {
   opacity: 0;
 }
 
 .ticket-1 {
-  animation: ticket-cycle-1 8s linear infinite;
+  animation: ticket-cycle-1 8s linear infinite alternate;
 }
 
 .ticket-2 {
-  animation: ticket-cycle-2 8s linear infinite;
+  animation: ticket-cycle-2 8s linear infinite alternate;
 }
 
 .ticket-3 {
-  animation: ticket-cycle-3 8s linear infinite;
+  animation: ticket-cycle-3 8s linear infinite alternate;
 }
 
 .ticket-4 {
-  animation: ticket-cycle-4 8s linear infinite;
+  animation: ticket-cycle-4 8s linear infinite alternate;
 }
 
 .ticket-5 {
-  animation: ticket-cycle-5 8s linear infinite;
+  animation: ticket-cycle-5 8s linear infinite alternate;
 }
 
 .ticket-6 {
-  animation: ticket-cycle-6 8s linear infinite;
+  animation: ticket-cycle-6 8s linear infinite alternate;
 }
 
 /* Билет 1 */

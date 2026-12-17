@@ -163,6 +163,8 @@
 }
 /* Бегущая лента мастей на первом экране */
 
+/* Бегущая лента мастей на первом экране */
+
 .suits-ticker {
   position: absolute;
   left: 0;
@@ -176,17 +178,18 @@
 
 .suits-ticker__track {
   display: flex;
-  width: 200%;
+  width: 300%;
+  height: 90px;
   animation: suits-move 12s linear infinite;
 }
 
 .suits-ticker__track img {
   display: block;
-  width: 50%;
+  width: 33.333333%;
   height: 90px;
   object-fit: fill;
   max-width: none;
-  flex: 0 0 50%;
+  flex: 0 0 33.333333%;
 }
 /* второй экран билет */
 
@@ -912,7 +915,7 @@
 
   55%,
   100% {
-    transform: translateY(180px);
+    transform: translateY(280px);
     opacity: 1;
   }
 }
