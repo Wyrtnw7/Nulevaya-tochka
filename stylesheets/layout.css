@@ -833,8 +833,8 @@
   width: 300px;
   height: 400px;
 
-  left: 650px;
-  top: -250px;
+  left: 600px;
+  top: -170px;
 
   background-image: url("../images/kran.png");
   background-size: 300% 100%;
@@ -846,6 +846,8 @@
     crane-claw 6s steps(1) infinite;
 }
 .crane {
+  width: 300px;
+  height: 400px;
   z-index: 2;
 }
 
@@ -854,7 +856,7 @@
   position: absolute;
   z-index: 3;
 
-  left: 710px;
+  left: 660px;
   top: 100px;
 
   animation: letter-wrap-move 6s ease-in-out infinite;

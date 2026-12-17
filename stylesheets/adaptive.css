@@ -1,3 +1,8 @@
+/* =========================================
+   TABLET — 601–1024 px
+   Размер макета: 1024 × 5203
+   ========================================= */
+
 @media screen and (min-width: 601px) and (max-width: 1024px) {
   /* 1. ЗВЁЗДЫ И ЛЕНТА МАСТЕЙ
      1024 × 576 */
@@ -9,37 +14,28 @@
   }
 
   .suits-ticker {
-    height: 4.6875vw;
+    height: 48px;
+    overflow: hidden;
+  }
+
+  .suits-ticker__track {
+    display: flex;
+    width: max-content;
+    height: 100%;
+    justify-content: flex-start;
+    animation-name: suits-move;
+    animation-duration: 12s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
   }
 
   .suits-ticker__track img {
-    height: 4.6875vw;
-  }
-  @media screen and (min-width: 601px) and (max-width: 1024px) {
-    .suits-ticker {
-      height: 48px;
-      overflow: hidden;
-    }
-
-    .suits-ticker__track {
-      display: flex;
-      width: max-content;
-      height: 100%;
-      justify-content: flex-start;
-      animation-name: suits-move;
-      animation-duration: 12s;
-      animation-timing-function: linear;
-      animation-iteration-count: infinite;
-    }
-
-    .suits-ticker__track img {
-      display: block;
-      width: auto;
-      height: 100%;
-      max-width: none;
-      flex: 0 0 auto;
-      object-fit: contain;
-    }
+    display: block;
+    width: auto;
+    height: 100%;
+    max-width: none;
+    flex: 0 0 auto;
+    object-fit: contain;
   }
 
   /* 2 И 3. БИЛЕТ, ЗВЁЗДЫ И ПАДАЮЩИЕ ФИШКИ
@@ -117,7 +113,6 @@
   /* 4. ТИПОГРАФИКА
      1024 × 616 */
 
-  /* Анимация типографики на планшете */
   .letters-image.tablet-letters {
     display: block;
   }
@@ -159,7 +154,6 @@
 
     width: 65%;
     flex: none;
-    transform: none;
     margin: 0 auto;
     align-self: center;
     transform: translateY(16%);
@@ -167,9 +161,8 @@
 
   .slot-fireworks {
     width: 40%;
-    left: 20%;
-    top: -67%;
     left: 25%;
+    top: -67%;
   }
 
   .chips-grid {
@@ -222,7 +215,8 @@
     object-fit: fill;
   }
 
-  /* 8. КРАН — TABLET 1024 × 577 */
+  /* 8. КРАН
+     1024 × 577 */
 
   .crane-screen {
     width: 100%;
@@ -250,6 +244,7 @@
     width: 60%;
   }
 }
+
 /* =========================================
    ТЕЛЕФОН: ДО 600 PX
    МАКЕТ: 412 × 4434
@@ -753,16 +748,5 @@
 
   .letters-screen--mobile {
     display: block !important;
-  }
-}
-/* ФИКСИРОВАННЫЕ РАЗМЕРЫ ДЕСКТОПА */
-@media screen and (min-width: 1025px) {
-  .crane {
-    width: 300px !important;
-    height: 400px !important;
-  }
-
-  .crane-letter {
-    width: 180px !important;
   }
 }
