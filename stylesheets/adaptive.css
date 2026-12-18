@@ -110,11 +110,34 @@
     overflow: hidden;
   }
 
-  /* 4. ТИПОГРАФИКА
-     1024 × 616 */
+  /* ПЛАНШЕТНАЯ ТИПОГРАФИКА */
+  @media screen and (min-width: 601px) and (max-width: 1024px) {
+    .letters-screen:not(.letters-screen--tablet) {
+      display: none !important;
+    }
 
-  .letters-image.tablet-letters {
-    display: block;
+    .letters-screen--tablet {
+      display: block !important;
+      width: 100%;
+      max-width: none;
+    }
+
+    .letters-screen--tablet .letters-image {
+      display: block;
+      animation: letters-change 0.9s steps(1, end) infinite;
+    }
+
+    .letters-screen--tablet .tablet-letters--1 {
+      animation-delay: 0s;
+    }
+
+    .letters-screen--tablet .tablet-letters--2 {
+      animation-delay: -0.3s;
+    }
+
+    .letters-screen--tablet .tablet-letters--3 {
+      animation-delay: -0.6s;
+    }
   }
 
   /* 5 И 6. АВТОМАТ И ФИШКИ
@@ -255,7 +278,7 @@
      412 × 595 */
 
   .first-screen {
-    background-image: url("../images/z1.png");
+    background-image: url("../images/z1.svg");
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
@@ -631,7 +654,7 @@
     aspect-ratio: 412 / 577;
     overflow: hidden;
 
-    background-image: url("../images/fonm.png");
+    background-image: url("../images/fonm.svg");
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
@@ -685,12 +708,12 @@
     overflow: hidden;
   }
 }
-/* По умолчанию планшетный блок скрыт */
-.letters-screen--tablet {
+/* По умолчанию скрываем планшетную и мобильную типографику */
+.letters-screen--tablet,
+.letters-screen--mobile {
   display: none !important;
 }
 
-/* Планшет */
 @media screen and (min-width: 601px) and (max-width: 1024px) {
   .letters-screen:not(.letters-screen--tablet) {
     display: none !important;
@@ -700,53 +723,31 @@
     display: block !important;
   }
 
-  .letters-screen--tablet .tablet-letters {
+  .letters-screen--tablet .letters-image {
     display: block;
   }
 
-  .letters-screen--tablet .tablet-letters--1 {
+  .letters-screen--tablet .letters-image--1 {
     animation-delay: 0s;
   }
 
-  .letters-screen--tablet .tablet-letters--2 {
+  .letters-screen--tablet .letters-image--2 {
     animation-delay: -0.3s;
   }
 
-  .letters-screen--tablet .tablet-letters--3 {
+  .letters-screen--tablet .letters-image--3 {
     animation-delay: -0.6s;
   }
 }
-
-/* ДЕСКТОП: только десктопная типографика */
-@media screen and (min-width: 1025px) {
-  .letters-screen {
-    display: block;
-  }
-
-  .letters-screen--tablet,
-  .letters-screen--mobile {
-    display: none !important;
-  }
-}
-
-/* ПЛАНШЕТ: только планшетная типографика */
-@media screen and (min-width: 601px) and (max-width: 1024px) {
-  .letters-screen:not(.letters-screen--tablet) {
-    display: none !important;
-  }
-
-  .letters-screen--tablet {
-    display: block !important;
-  }
-}
-
-/* ТЕЛЕФОН: только мобильная типографика */
+/* Показываем мобильную типографику только на телефонах */
 @media screen and (max-width: 600px) {
-  .letters-screen:not(.letters-screen--mobile) {
-    display: none !important;
-  }
-
   .letters-screen--mobile {
     display: block !important;
+  }
+}
+/* Скрыть планшетную типографику на десктопе */
+@media screen and (min-width: 1025px) {
+  .letters-screen--tablet {
+    display: none !important;
   }
 }

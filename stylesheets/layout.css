@@ -5,7 +5,7 @@
   width: 100%;
   max-width: 1920px;
   aspect-ratio: 16 / 9;
-  background-image: url("../images/fons1.png");
+  background-image: url("../images/fons1.svg");
   background-size: 100% 100%;
   background-repeat: no-repeat;
   overflow: hidden;
@@ -32,19 +32,19 @@
 .first-star.big {
   width: 75px;
   height: 75px;
-  background-image: url("../images/Bigstar.png");
+  background-image: url("../images/Bigstar.svg");
 }
 
 .first-star.medium {
   width: 48px;
   height: 48px;
-  background-image: url("../images/Mediumstar.png");
+  background-image: url("../images/Mediumstar.svg");
 }
 
 .first-star.small {
   width: 27px;
   height: 27px;
-  background-image: url("../images/Smallstar.png");
+  background-image: url("../images/Smallstar.svg");
 }
 
 /* Расположение */
@@ -67,17 +67,17 @@
 
 .first-star.big {
   width: 6%;
-  background-image: url("../images/Bigstar.png");
+  background-image: url("../images/Bigstar.svg");
 }
 
 .first-star.medium {
   width: 4.3%;
-  background-image: url("../images/Mediumstar.png");
+  background-image: url("../images/Mediumstar.svg");
 }
 
 .first-star.small {
   width: 2.8%;
-  background-image: url("../images/Smallstar.png");
+  background-image: url("../images/Smallstar.svg");
 }
 
 /* Расположение звёзд */
@@ -818,7 +818,7 @@
   height: auto;
   overflow: hidden;
 
-  background-image: url("../images/fon6.png");
+  background-image: url("../images/fon6.svg");
   background-size: 100% 100%;
   background-position: center;
   background-repeat: no-repeat;

@@ -1,0 +1,30 @@
+<svg width="960" height="540" viewBox="0 0 960 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M240.266 175L261.937 254.771L337.038 268.409L261.937 288.223L240.266 364.433L216.914 288.223L142 268.409L216.914 254.771L240.266 175Z" fill="#F3E2BE"/>
+<g filter="url(#filter0_f_790_190)">
+<path d="M720.266 175L741.937 254.771L817.038 268.409L741.937 288.223L720.266 364.433L696.914 288.223L622 268.409L696.914 254.771L720.266 175Z" fill="#F3E2BE"/>
+</g>
+<g filter="url(#filter1_f_790_190)">
+<path d="M720.266 175L741.937 254.771L817.038 268.409L741.937 288.223L720.266 364.433L696.914 288.223L622 268.409L696.914 254.771L720.266 175Z" fill="#F3E2BE"/>
+</g>
+<path d="M720.266 175L741.937 254.771L817.038 268.409L741.937 288.223L720.266 364.433L696.914 288.223L622 268.409L696.914 254.771L720.266 175Z" fill="#F3E2BE"/>
+<g filter="url(#filter2_f_790_190)">
+<path d="M720.055 234L728.227 264.081L756.546 269.223L728.227 276.695L720.055 305.433L711.249 276.695L683 269.223L711.249 264.081L720.055 234Z" fill="white"/>
+</g>
+<defs>
+<filter id="filter0_f_790_190" x="562" y="115" width="315.039" height="309.434" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="30" result="effect1_foregroundBlur_790_190"/>
+</filter>
+<filter id="filter1_f_790_190" x="602" y="155" width="235.039" height="229.434" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="10" result="effect1_foregroundBlur_790_190"/>
+</filter>
+<filter id="filter2_f_790_190" x="663" y="214" width="113.547" height="111.434" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="10" result="effect1_foregroundBlur_790_190"/>
+</filter>
+</defs>
+</svg>
