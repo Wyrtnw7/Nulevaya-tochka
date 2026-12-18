@@ -648,11 +648,12 @@
      412 × 577 */
 
   .crane-screen {
-    width: 100%;
+    width: 103%;
     max-width: none;
     height: auto;
     aspect-ratio: 412 / 577;
     overflow: hidden;
+    margin-left: -1%;
 
     background-image: url("../images/fonm.svg");
     background-size: 100% 100%;
